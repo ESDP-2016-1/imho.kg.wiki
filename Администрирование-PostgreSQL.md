@@ -21,3 +21,11 @@
 </pre>
 > пример:  
 > CREATE USER railsuser WITH SUPERUSER CREATEDB CREATEROLE PASSWORD 'simplepass';
+
+## Редактирование пользователя
+#### ` ALTER USER username [WITH option]; `
+<pre>
+опции для изменения такие же как и для создания
+</pre>
+> пример:  
+> CREATE USER railsuser WITH NOCREATEDB PASSWORD 'NEWsimplepass';
