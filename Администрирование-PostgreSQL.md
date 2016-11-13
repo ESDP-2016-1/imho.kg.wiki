@@ -1,8 +1,10 @@
 # Пользователи
 ## Создание пользователя
-` CREATE USER username [ [ WITH ] option [ ... ] ] `
-	option:   SUPERUSER | NOSUPERUSER
-    	        | CREATEDB | NOCREATEDB
+#### ` CREATE USER username [ [ WITH ] option [ ... ] ] `
+<pre>
+опции(option):    
+    		  SUPERUSER | NOSUPERUSER
+    		| CREATEDB | NOCREATEDB
     		| CREATEROLE | NOCREATEROLE
     		| CREATEUSER | NOCREATEUSER
     		| INHERIT | NOINHERIT
@@ -16,3 +18,6 @@
     		| ADMIN role_name [, ...]
     		| USER role_name [, ...]
     		| SYSID uid  
+</pre>
+> пример:  
+> CREATE USER railsuser WITH SUPERUSER CREATEDB CREATEROLE PASSWORD 'simplepass';
