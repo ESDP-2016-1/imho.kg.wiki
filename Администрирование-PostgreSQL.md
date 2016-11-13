@@ -29,3 +29,8 @@
 </pre>
 > пример:  
 > CREATE USER railsuser WITH NOCREATEDB PASSWORD 'NEWsimplepass';
+
+## Удаление пользователя
+#### ` DROP USER username; `
+> пример:  
+> DROP USER railsuser;
