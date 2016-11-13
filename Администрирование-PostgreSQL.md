@@ -91,3 +91,5 @@ ALTER ROLE { указание_роли | ALL } [ IN DATABASE имя_бд ] RESET
   | CURRENT_USER
   | SESSION_USER
 </pre>
+> пример:  
+> ALTER ROLE admin NOCREATEROLE NOCREATEDB;
