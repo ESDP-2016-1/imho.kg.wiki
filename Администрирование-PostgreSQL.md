@@ -93,3 +93,9 @@ ALTER ROLE { указание_роли | ALL } [ IN DATABASE имя_бд ] RESET
 </pre>
 > пример:  
 > ALTER ROLE admin NOCREATEROLE NOCREATEDB;
+
+## Удаление Роли
+#### ` DROP ROLE [ IF EXISTS ] имя [, ...]; `
+> пример:  
+> DROP ROLE IF EXISTS railsuser , railsadmin;
+
