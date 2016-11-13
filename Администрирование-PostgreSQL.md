@@ -38,9 +38,9 @@
 
 # Роли
 ## Создание Роли
-#### ` CREATE ROLE rolename [ [ WITH ] option [ ... ] ]; `
+#### ` CREATE ROLE имя [ [ WITH ] параметр [ ... ] ] `
 <pre>
-параметры(option):
+параметр:
       SUPERUSER | NOSUPERUSER
     | CREATEDB | NOCREATEDB
     | CREATEROLE | NOCREATEROLE
@@ -62,13 +62,10 @@
 > пример:  
 > CREATE ROLE admin WITH CREATEDB CREATEROLE;
 
-## Редактирование Пользователя
-#### ` ALTER USER username [WITH option]; `
+## Редактирование Роли
+#### ` ALTER ROLE указание_роли [ WITH ] параметр [ ... ] `
 <pre>
-ALTER ROLE указание_роли [ WITH ] параметр [ ... ]
-
-Здесь параметр:
-
+параметр:
       SUPERUSER | NOSUPERUSER
     | CREATEDB | NOCREATEDB
     | CREATEROLE | NOCREATEROLE
