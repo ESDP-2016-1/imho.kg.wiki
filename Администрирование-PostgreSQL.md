@@ -1,6 +1,6 @@
 # Пользователи
 ## Создание пользователя
-> CREATE USER username [ [ WITH ] option [ ... ] ]
+` CREATE USER username [ [ WITH ] option [ ... ] ] `
 	option:   SUPERUSER | NOSUPERUSER
     	        | CREATEDB | NOCREATEDB
     		| CREATEROLE | NOCREATEROLE
