@@ -34,7 +34,8 @@
 #### ` DROP USER username; `
 > пример:  
 > DROP USER railsuser;
-<br>
+
+
 # Роли
 ## Создание Роли
 #### ` CREATE ROLE rolename [ [ WITH ] option [ ... ] ]; `
@@ -60,3 +61,36 @@
 </pre>
 > пример:  
 > CREATE ROLE admin WITH CREATEDB CREATEROLE;
+
+## Редактирование Пользователя
+#### ` ALTER USER username [WITH option]; `
+<pre>
+ALTER ROLE указание_роли [ WITH ] параметр [ ... ]
+
+Здесь параметр:
+
+      SUPERUSER | NOSUPERUSER
+    | CREATEDB | NOCREATEDB
+    | CREATEROLE | NOCREATEROLE
+    | CREATEUSER | NOCREATEUSER
+    | INHERIT | NOINHERIT
+    | LOGIN | NOLOGIN
+    | REPLICATION | NOREPLICATION
+    | BYPASSRLS | NOBYPASSRLS
+    | CONNECTION LIMIT предел_подключений
+    | [ ENCRYPTED | UNENCRYPTED ] PASSWORD 'пароль'
+    | VALID UNTIL 'дата_время'
+
+ALTER ROLE имя RENAME TO новое_имя
+
+ALTER ROLE { указание_роли | ALL } [ IN DATABASE имя_бд ] SET параметр_конфигурации { TO | = } { значение | DEFAULT }
+ALTER ROLE { указание_роли | ALL } [ IN DATABASE имя_бд ] SET параметр_конфигурации FROM CURRENT
+ALTER ROLE { указание_роли | ALL } [ IN DATABASE имя_бд ] RESET параметр_конфигурации
+ALTER ROLE { указание_роли | ALL } [ IN DATABASE имя_бд ] RESET ALL
+
+Здесь указание_роли:
+
+  [ GROUP ] имя_роли
+  | CURRENT_USER
+  | SESSION_USER
+</pre>
