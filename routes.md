@@ -2,7 +2,7 @@
 
 imho.kg/ || imho.kg/main
 
-imho.kg/sign_in	    `&nbsp;&nbsp;&nbsp;&nbsp;`   #device login
+imho.kg/sign_in	    `          `   #device login
 
 imho.kg/sign_out    `&nbsp;&nbsp;&nbsp;&nbsp;`   #device logout
 
