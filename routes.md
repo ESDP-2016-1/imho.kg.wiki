@@ -30,5 +30,7 @@ post imho.kg/ajax_post_add_rating   `          `   #Для добавления 
 
 ### Partial Convention
 partials/_comment_item.html.erb
+
 partials/_company_item.html.erb
+
 partials/_subcomment_item.html.erb
