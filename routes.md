@@ -25,3 +25,7 @@ get imho.kg/ajax_get_positive_posts   `          `   #Позитивные от�
 get imho.kg/ajax_get_company_existance   `          `   #На форме добавления поста
 
 post imho.kg/ajax_post_add_rating   `          `   #Для добавления звездочек
+
+
+
+### Partial Convention
