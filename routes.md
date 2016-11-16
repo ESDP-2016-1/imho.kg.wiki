@@ -13,11 +13,16 @@
 #### Devise routes
 . `imho.kg/sign_in`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница входа_  
   
-. `imho.kg/sign_out`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница входа_  
+. `imho.kg/sign_out`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница выхода Пользователя_  
   
-. `imho.kg/sign_up`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница входа_  
+. `imho.kg/sign_up`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница регистрации Пользователя_  
   
-
+. `imho.kg/recovery`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница восстановления пароля Пользователя_  
+  
+. `imho.kg/myaccount`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница профиля Пользователя прошедшего авторизацию_  
+  
+. `imho.kg/myaccount/:id/edit`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница редактирования профиля Пользователя_  
+  
 
 get imho.kg/categoty/:id   `          `   #page_number , as category_path    #Категории компаний
 
