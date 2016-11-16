@@ -1,9 +1,9 @@
 ### MVC routes
-*imho.kg 
-*imho.kg/companies/:id
-*imho.kg/companies/:id/review
-*imho.kg/categories/:id
-*imho.kg/users/:id
+. `imho.kg`  `          `  _Главная_  
+. `imho.kg/companies/:id`  `          `  _Страница Комании_
+. `imho.kg/companies/:id/review`  `          `  _Страница отзывов о Компании_
+. `imho.kg/categories/:id`  `          `  _Страница Категории компаний (КАТАЛОГ)_
+. `imho.kg/users/:id`  `          `  _Станица информации о Пользователе_
 
 #### Devise routes
 *imho.kg/sign_in	    `          `   #device login
