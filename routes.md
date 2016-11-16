@@ -26,15 +26,15 @@
 . `imho.kg/myaccount/edit`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница редактирования профиля Пользователя_  
   
   
-### AJAX
+### AJAX routes
 
-. `get imho.kg/ajax_get_negative_posts`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница редактирования профиля Пользователя_  
+. `get imho.kg/ajax_get_negative_posts`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _..._  
   
-. `get imho.kg/ajax_get_positive_posts`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница редактирования профиля Пользователя_  
+. `get imho.kg/ajax_get_positive_posts`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _..._  
   
-. `get imho.kg/ajax_get_company_present`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница редактирования профиля Пользователя_  
+. `get imho.kg/ajax_get_company_present`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _..._  
   
-. `get imho.kg/ajax_get_company_rating`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница редактирования профиля Пользователя_  
+. `get imho.kg/ajax_get_company_rating`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _..._  
   
-. `post imho.kg/ajax_post_add_rating`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница редактирования профиля Пользователя_  
+. `post imho.kg/ajax_post_add_rating`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _..._  
   
