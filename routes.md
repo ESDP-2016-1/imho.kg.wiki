@@ -1,12 +1,14 @@
 ### MVC routes
+*imho.kg 
+*imho.kg/companies/:id
+*imho.kg/companies/:id/review
+*imho.kg/categories/:id
+*imho.kg/users/:id
 
-imho.kg/ || imho.kg/main
-
-imho.kg/sign_in	    `          `   #device login
-
-imho.kg/sign_out    `          `   #device logout
-
-imho.kg/sign_up	    `          `   #sign_up
+#### Devise routes
+*imho.kg/sign_in	    `          `   #device login
+*imho.kg/sign_out    `          `   #device logout
+*imho.kg/sign_up	    `          `   #sign_up
 
 
 
