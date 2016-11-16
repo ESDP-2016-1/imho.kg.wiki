@@ -1,12 +1,17 @@
 ### MVC routes
-. `imho.kg`  `          `  _Главная_  
-. `imho.kg/companies/:id`  `          `  _Страница Комании_
-. `imho.kg/companies/:id/review`  `          `  _Страница отзывов о Компании_
-. `imho.kg/categories/:id`  `          `  _Страница Категории компаний (КАТАЛОГ)_
-. `imho.kg/users/:id`  `          `  _Станица информации о Пользователе_
-
+. `imho.kg`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Главная_  
+  
+. `imho.kg/companies/:id`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница Комании_  
+  
+. `imho.kg/companies/:id/review`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница отзывов о Компании_  
+  
+. `imho.kg/categories/:id`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница Категории компаний (КАТАЛОГ)_  
+  
+. `imho.kg/users/:id`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Станица информации о Пользователе_  
+  
+  
 #### Devise routes
-*imho.kg/sign_in	    `          `   #device login
+. `imho.kg/sign_in`	    `          `   #device login
 *imho.kg/sign_out    `          `   #device logout
 *imho.kg/sign_up	    `          `   #sign_up
 
