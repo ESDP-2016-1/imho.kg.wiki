@@ -11,10 +11,12 @@
   
   
 #### Devise routes
-. `imho.kg/sign_in`	    `          `   #device login
-*imho.kg/sign_out    `          `   #device logout
-*imho.kg/sign_up	    `          `   #sign_up
-
+. `imho.kg/sign_in`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница входа_  
+  
+. `imho.kg/sign_out`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница входа_  
+  
+. `imho.kg/sign_up`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница входа_  
+  
 
 
 get imho.kg/categoty/:id   `          `   #page_number , as category_path    #Категории компаний
