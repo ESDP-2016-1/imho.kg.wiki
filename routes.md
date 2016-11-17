@@ -7,7 +7,7 @@
   
 &nbsp;&nbsp;&nbsp;&nbsp;  `imho.kg/categories/:id`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница Категории компаний (КАТАЛОГ)_  
   
-&nbsp;&nbsp;&nbsp;&nbsp;  `imho.kg/comments/:id`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница Отзыва  
+&nbsp;&nbsp;&nbsp;&nbsp;  `imho.kg/comments/:id`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Страница Отзыва_  
   
 &nbsp;&nbsp;&nbsp;&nbsp;  `imho.kg/users/:id`  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  _Станица информации о Пользователе_  
   
